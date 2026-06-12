@@ -1,2 +1,3 @@
 # THE-STONE-PAPER-SCISSOR-GAME
-A classic game brought to life with code—this Stone, Paper, Scissors program combines randomness with smart logic. Using creative mappings and efficient conditions, it turns simple inputs into an interactive battle, showcasing how coding can make even basic ideas fun and dynamic.
+This Stone–Paper–Scissors project recreates the timeless game through code, using randomization and logical comparisons to determine winners. Designed to be both fun and educational, it showcases fundamental programming techniques while providing an interactive experience for users.
+
